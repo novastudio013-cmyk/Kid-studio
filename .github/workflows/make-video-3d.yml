@@ -112,7 +112,7 @@ jobs:
             studio/agent_state.json
             studio/analytics.json
             studio/config.json
-          retention-days: 7
+          retention-days: 30
           if-no-files-found: ignore
 
       - name: Save topic history

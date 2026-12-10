@@ -1409,7 +1409,7 @@ def check_credentials():
 def build_upload_body(story, cfg, fmt, lang="en"):
     """Build the videos.insert request body. Pure function - unit tested."""
     title = story["title"][:95] + (" #Shorts" if fmt == "short" else "")
-    desc = (story.get("description") or ""
+    desc = ((story.get("description") or "")
             + "\n\nOriginal 3D characters, story and music, made by " + cfg["channel_name"]
             + ". Animation and voice are created with AI-assisted tools."
             + "\n#kids #learning #toddler")

@@ -62,7 +62,7 @@ jobs:
           path: |
             studio/output/finish-*/final.mp4
             studio/output/finish-*/thumb.jpg
-          retention-days: 7
+          retention-days: 30
           if-no-files-found: ignore
 
       - name: Save upload history

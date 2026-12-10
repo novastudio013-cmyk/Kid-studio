@@ -1,0 +1,7 @@
+# build output and caches - never commit these
+__pycache__/
+*.pyc
+.pytest_cache/
+studio/output/
+studio/scratch/
+# unpublished clips are added by hand through the GitHub website on a PRIVATE repo only
